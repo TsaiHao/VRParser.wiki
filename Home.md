@@ -9,3 +9,5 @@
 
 # For devalopers
 [parser库的关键概念](https://github.com/rehabsdu/VRParser/wiki/parser%E5%BA%93%E7%9A%84%E5%85%B3%E9%94%AE%E6%A6%82%E5%BF%B5)
+
+[待完善的地方](https://github.com/rehabsdu/VRParser/wiki/%E5%BE%85%E5%AE%8C%E5%96%84%E7%9A%84%E5%9C%B0%E6%96%B9)
